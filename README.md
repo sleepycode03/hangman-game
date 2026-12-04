@@ -17,3 +17,7 @@ Python 표준 라이브러리만 사용해 만든 콘솔 기반 행맨(Hangman) 
 ```bash
 python hangman.py
 ```
+
+## 실행 화면
+
+![실행 화면](screenshots/cli.png)
